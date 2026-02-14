@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>All About Me ♡</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Side-by-side layout for profile and bio */
+        .profile-section {
+            display: flex;
+            align-items: flex-start;
+            gap: 20px;
+            margin-top: 20px;
+        }
+        .bio-content { flex: 2; }
+        .profile-pic { flex: 1; text-align: right; }
+        .profile-pic img {
+            border: 5px solid #fbb1bd;
+            border-radius: 20px;
+            max-width: 200px;
+        }
+
+        /* Two-column layout for Education and Achievements */
+        .info-grid {
+            display: flex;
+            gap: 20px;
+            margin-top: 20px;
+        }
+        .info-box {
+            flex: 1;
+            background-color: #fff;
+            border: 2px dashed #ff85a2; /* Cute dashed border */
+            padding: 15px;
+            border-radius: 15px;
+        }
+        .info-box h3 {
+            color: #ff85a2;
+            margin-top: 0;
+            font-size: 1.1em;
+            border-bottom: 1px solid #fbb1bd;
+            padding-bottom: 5px;
+        }
+        ul {
+            padding-left: 20px;
+            margin: 0;
+        }
+        li { margin-bottom: 8px; }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="activities.html">Activities</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="container">
+        <h2>About Me</h2>
+        
+        <div class="profile-section">
+            <div class="bio-content">
+                <div class="text-box">
+                    <h3>Hi! I'm Danicka Peralta</h3>
+                    <p>
+                        18 years old, and you can call me Nicka or Ikay. My family knows how i love to sing, but i just do it as my past time. I also love to eat, to watch movies and anime, and to read wattpad and other books. I'm still learning to cook different foods, and i would love to bake someday. Also this is my first time doing my own website so don't expect too much. Thank you for visiting and have a nice day! ♡
+                    </p>
+                </div>
+            </div>
+            <div class="profile-pic">
+                <img src="img.png.png" alt="Me">
+            </div>
+        </div>
+
+        <div class="info-grid">
+            <div class="info-box">
+                <h3>Education 🎓</h3>
+                <ul>
+                    <li><strong>Elementary - High School:</strong> Lakeview Integrated School</li>
+                    <li><strong>Senior High School:</strong> Lyceum of Alabang - ICT</li>
+                </ul>
+            </div>
+
+            <div class="info-box">
+                <h3>Achievements 🏆</h3>
+                <ul>
+                    <li><strong>Grade 4</strong> - Top 4</li>
+                    <li><strong>Grade 5</strong> - Top 5</li>
+                    <li><strong>Grade 6</strong> - With Honors</li>
+                    <li><strong>Grade 8</strong> - With Honors</li>
+                    <li><strong>Grade 11</strong> - With Honors</li>
+                    <li><strong>Grade 12</strong> - With Honors, NCII Passer</li>
+                </ul>
+            </div>
+</body>
+</html>
